@@ -111,7 +111,7 @@ const Products = () => {
             <div
               id={product.id}
               key={product.id}
-              className="col-md-4 col-sm-6 col-xs-8 col-12 mb-4 d-flex align-items-stretch justify-content-center"
+              className="col-md-3 col-sm-6 col-xs-8 col-12 mb-4 d-flex align-items-stretch justify-content-center"
             >
               <ProductCard
                 product={product}

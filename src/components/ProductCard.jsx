@@ -52,7 +52,7 @@ const ProductCard = ({ product, onAddToCart, onBuyNow }) => {
           top
           src={product.image}
           alt={title}
-          style={{ height: "200px", width: "auto", objectFit: "contain" }}
+          style={{ height: "200px", width: "200px", objectFit: "contain" }}
         />
       </div>
 
